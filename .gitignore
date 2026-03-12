@@ -1,0 +1,62 @@
+# ESP-IDF Git Ignore
+
+# Build output
+
+/build/
+/build_*/
+
+# ESP-IDF generated files
+
+sdkconfig
+sdkconfig.old
+
+# CMake files
+
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+
+# VSCode settings
+
+.vscode/
+
+# CLion / JetBrains
+
+.idea/
+
+# macOS files
+
+.DS_Store
+
+# Python cache
+
+**pycache**/
+*.pyc
+
+# Log files
+
+*.log
+
+# Temporary files
+
+*.tmp
+*.temp
+
+# Partition table build output
+
+partition_table/
+
+# ESP-IDF component manager
+
+managed_components/
+
+# Flash / binary artifacts
+
+*.bin
+*.elf
+*.map
+
+# NVS partition dump
+
+nvs_partition.bin

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>ESP32 OLED Control</title>
+    <link rel="stylesheet">
+</head>
+<style>
+    body{
+    background:#111;
+    color:white;
+    font-family:Arial;
+    text-align:center;
+}
+
+.container{
+    margin-top:100px;
+}
+
+input{
+    padding:10px;
+    font-size:18px;
+}
+
+button{
+    padding:10px 20px;
+    font-size:18px;
+    background:#00c853;
+    border:none;
+    color:white;
+    cursor:pointer;
+}
+</style>
+<body>
+
+<div class="container">
+
+<h1>ESP32 OLED Control</h1>
+
+<input id="textInput" type="text" placeholder="Enter message">
+
+<button onclick="sendText()">Send</button>
+
+</div>
+
+<script>
+    function sendText(){
+        const msg = document.getElementById("textInput").value;
+
+
+        fetch(`/display?msg=${msg}`)
+        .then(res => res.text())
+        .then(data=>{
+            console.log(data)
+        })
+    }
+</script>
+
+</body>
+</html>
